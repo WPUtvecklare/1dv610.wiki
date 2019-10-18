@@ -25,6 +25,8 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ## Test Case 1.3 Failed search for jobs without keyword
 
+Make sure searching for jobs cannot happen when city is correct but keyword is missing
+
 ### Input:
 
 * Testcase 1.1
@@ -101,6 +103,8 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ## Test Case 1.7.2 Successful search with no results
 
+Make sure that a weird search phrase should not display any job listings
+
 ### Input:
 
 * Enter a keyword and city with at least 3 characters: "adasdsad" and "lkqwleqwe"
@@ -111,14 +115,17 @@ Make sure searching for jobs cannot happen without entering any fields
 * Feedback: "Found 0 job listings"
 * A form for searching jobs is shown
 
-## Test Case 2.1 The amount of job listings should match the results from Arbetsförmedlingen
+## Test Case 2.1 The amount of job listings should be correct
+
+Make sure that the amount of jobs found should match the results from Arbetsförmedlingen
 
 ### Input:
 
 * Testcase 1.7.1
-* Go to [Platsbanken](https://arbetsformedlingen.se/platsbanken/) and search for the same phrase (Utvecklare kalmar)
+* Go to [Platsbanken](https://arbetsformedlingen.se/platsbanken/) and search for the same phrase "utvecklare kalmar"
 
 ### Output:
 
 * Feedback: "Found X job listings"
 * The amount of job listings found (X) should match the amount of jobs listed [here](https://arbetsformedlingen.se/platsbanken/annonser?pd=0&sort=1&page=1&loc=&prof=FRITEXT:utvecklare%20kalmar:utvecklare%20kalmar&profAr=) but not exceed 10.
+* Job listings are shown below
