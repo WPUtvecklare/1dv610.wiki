@@ -84,7 +84,8 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ### Output:
 
-* See testcase 2.1
+* The amount of jobs found are shown as "Found X job listings". Job listings are shown below
+* A form for searching jobs is shown
 
 ## Test case 1.7.1 Successful search with keyword and city
 
@@ -96,15 +97,28 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ### Output:
 
-* See testcase 2.1
+* See testcase 1.7
 
-## Test Case 2.1 Jobs listings are shown
+## Test Case 1.7.2 Successful search with no results
 
 ### Input:
 
-* Testcase 1.7
+* Enter a keyword and city with at least 3 characters: "adasdsad" and "lkqwleqwe"
+* Click "Search" button
 
 ### Output:
 
-* The amount of jobs found are shown as "Found X job listings". Job listings are shown below
+* Feedback: "Found 0 job listings"
 * A form for searching jobs is shown
+
+## Test Case 2.1 The amount of job listings should match the results from Arbetsförmedlingen
+
+### Input:
+
+* Testcase 1.7.1
+* Go to [Platsbanken](https://arbetsformedlingen.se/platsbanken/) and search for the same phrase (Utvecklare kalmar)
+
+### Output:
+
+* Feedback: "Found X job listings"
+* The amount of job listings found (X) should match the amount of jobs listed [here](https://arbetsformedlingen.se/platsbanken/annonser?pd=0&sort=1&page=1&loc=&prof=FRITEXT:utvecklare%20kalmar:utvecklare%20kalmar&profAr=) but not exceed 10.
