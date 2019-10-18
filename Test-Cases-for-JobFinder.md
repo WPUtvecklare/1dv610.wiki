@@ -129,3 +129,14 @@ Make sure that the amount of jobs found should match the results from Arbetsför
 * Feedback: "Found X job listings"
 * The amount of job listings found (X) should match the amount of jobs listed [here](https://arbetsformedlingen.se/platsbanken/annonser?pd=0&sort=1&page=1&loc=&prof=FRITEXT:utvecklare%20kalmar:utvecklare%20kalmar&profAr=) but not exceed 10.
 * Job listings are shown below
+
+## Test Case 3.1 Should be able to apply for a job
+
+### Input:
+
+* Enter a correct search phrase, see testcase 1.7.1
+
+### Output:
+
+* See testcase 1.7
+* All jobs listed should have a green button with the text "Apply this job"
