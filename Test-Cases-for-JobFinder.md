@@ -84,10 +84,9 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ### Output:
 
-* The amount of jobs found are shown as "Found X job listings". Job listings are shown below
-* A form for searching jobs is shown
+* See testcase 2.1
 
-## Test case 1.8 Successful search with keyword and city
+## Test case 1.7.1 Successful search with keyword and city
 
 ### Input:
 
@@ -97,6 +96,15 @@ Make sure searching for jobs cannot happen without entering any fields
 
 ### Output:
 
+* See testcase 2.1
+
+## Test Case 2.1 Jobs listings are shown
+
+### Input:
+
+* Testcase 1.7
+
+### Output:
+
 * The amount of jobs found are shown as "Found X job listings". Job listings are shown below
 * A form for searching jobs is shown
-* The first job listed should have the field "City: Kalmar"
