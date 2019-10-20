@@ -1,1 +1,1 @@
-© Adam Bergman 2019
+Adam Bergman 2019
