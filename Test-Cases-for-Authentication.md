@@ -12,8 +12,6 @@ Example: "Monday, the 8th of July 2015, The time is 10:59:21".
  * The text "Not logged in", is shown.
  * A form for login is shown
  * Todays date and time is shown in correct format.
- 
-![After Input](images/notLoggedIn.png)
 
 ***
 
@@ -30,8 +28,6 @@ Make sure login cannot happen without entering any fields
  * Feedback: “Username is missing” is shown
  * A form for login is shown
 
-![After Input](images/usernameIsMissing.png)
-
 ***
 
 ## Test case 1.3: Failed login with only username
@@ -47,8 +43,6 @@ Make sure login cannot happen without entering both fields
  * Feedback: “Password is missing” is shown
  * A form for login is shown.
  * "Admin" is filled in as username
-
-![After Input](images/MissingPassword.png)
 
 ***
 
@@ -67,8 +61,6 @@ Make sure login cannot happen without entering both fields
  * A form for login is shown.
  * Password is empty
 
-![After Input](images/usernameIsMissing.png)
-
 ***
 
 ## Test case 1.5: Failed login with wrong password but existing username
@@ -85,8 +77,6 @@ Make sure login cannot happen without correct password
  * A form for login is shown.
  * Password is empty
  * "Admin" is filled in as username
-
-![After Input](images/WrongNameOrPass.png)
 
 ***
 
@@ -105,8 +95,6 @@ Make sure login cannot happen without correct username even if some user has tha
  * Password is empty
  * "admin" is filled in as username
 
-![After Input](images/WrongUserName.png)
-
 ***
 
 ## Test case 1.7: Successful login with correct Username and Password
@@ -123,8 +111,6 @@ Make sure login will happen if correct username and password is used
  * A button for logout is shown.
  * (No login form)
 
-![After Input](images/LoginCorrect.png)
-
 ***
 
 ## Test case 1.8: Still logged in after reload
@@ -139,9 +125,6 @@ Make sure we are kept logged in after a reload of the page
  * No feedback is shown
  * A button for logout is shown.
 
-
-![After Input](images/StillLoggedIn.png)
-
 ## Test case 1.8.1: Still logged in after reload with resend of information (f5)
 Make sure we are kept logged in after a reload of the page 
 
@@ -154,8 +137,6 @@ Make sure we are kept logged in after a reload of the page
  * No feedback is shown
  * A button for logout is shown.
 
-
-![After Input](images/StillLoggedIn.png)
 
 ***
 
@@ -172,8 +153,6 @@ Make sure we are logged in all windows and tabs of the same browser
  * A button for logout is shown.
 
 
-![After Input](images/TwoTabsLoggedIn.png)
-
 ***
 
 ## Test case 2.1: Logout
@@ -188,8 +167,6 @@ Make sure we are logged out after pressing logout
  * The feedback "Bye bye!" is shown
  * An empty form for login is shown.
 
-
-![After Input](images/LoggedOut.png)
 
 ***
 
@@ -206,8 +183,6 @@ Make sure we are logged out after closing the browser
  * See testcase 1.1
 
 
-![After Input](images/notLoggedIn.png)
-
 ***
 
 ## Test case 2.3: Logged out in every window
@@ -223,12 +198,6 @@ Make sure that we are REALLY logged out...
  * second tab: "No feedback"
  * Both tabs: login form is shown
  * Both tabs: "Not logged in"
-
-### Tab 1
-![After Input](images/LoggedOut.png)
-
-### Tab 2
-![After Input](images/notLoggedIn.png)
 
 ***
 
@@ -262,9 +231,6 @@ Normal navigation to page, page is shown.
  * The feedback "Welcome and you will be remembered" is shown
  * A logout button is shown
  * Client has cookies for username and password, username is "Admin", password is a random string, unreadable
- 
-![After Input](images/loginwithkeep.png)
-![After Input](images/cookies.png)
 
 ## Test case 3.2, Reload removes feedback
 
@@ -277,9 +243,6 @@ Normal navigation to page, page is shown.
  * No feedback is shown
  * A logout button is shown
  * Client has cookies for username and password, username is "Admin", password is a random string, unreadable
- 
-![After Input](images/StillLoggedIn.png)
-![After Input](images/cookies.png)
 
 
 ## Test case 3.3, Login by cookies
@@ -294,9 +257,6 @@ Normal navigation to page, page is shown.
  * Feedback "Welcome back with cookie" is shown
  * A logout button is shown
  * Client still has cookies for username and password, username is "Admin", password is a random string, unreadable
- 
-![After Input](images/LoginByCookies.png)
-![After Input](images/cookies.png)
 
 ## Test case 3.4, Failed login by manipulated cookies
 Make sure login attempts fail if cookies are manipulated.
@@ -312,8 +272,6 @@ Make sure login attempts fail if cookies are manipulated.
  * The text "Not logged in" is shown
  * Cookies for login is removed (only PHPSESSID cookie is left)
  
-![After Input](images/WrongInformationInCookies.png)
-
 ## Test case 3.5, Failed login by manipulated "to old" cookie
 Make sure login attempts fail if cookies are manipulated to last longer.
 
@@ -329,8 +287,6 @@ Make sure login attempts fail if cookies are manipulated to last longer.
  * The text "Not logged in" is shown
  * Cookies for login is removed (only PHPSESSID cookie is left)
  
-![After Input](images/WrongInformationInCookies.png)
-
 ## Test case 3.6, Stop session hijacking
 Make sure a session cookie is not valid in another browser.
 
@@ -383,8 +339,6 @@ When user wants to register a registration form should be shown.
  * A form for Registration of a new user is shown
  * A button/link with text "Back to login" is shown.
 
-![After Input](images/tc4.1.png)
-
 ***
 
 
@@ -399,8 +353,6 @@ When user wants to register a registration form should be shown.
  * The text "Not logged in", is shown.
  * Form for login is shown
 
-![After Input](images/tc4.2.png)
-
 ***
 
 ## Testfall 4.3: Register without any credentials fails
@@ -413,8 +365,6 @@ When user wants to register a registration form should be shown.
  * Message "Username has too few characters, at least 3 characters. Password has too few characters, at least 6 characters."
  * The text "Not logged in", is shown.
  * Still shows the register form
-
-![After Input](images/tc4.3.png)
 
 ***
 
@@ -429,8 +379,6 @@ When user wants to register a registration form should be shown.
  * Message: "Password has too few characters, at least 6 characters."
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in.
-
-![After Input](images/tc4.4.png) 
 
 
 ***
@@ -449,8 +397,6 @@ When user wants to register a registration form should be shown.
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in, like "ad".
   
-![After Input](images/tc4.5.png) 
-
 ***
 
 ## Test case 4.6: Register with a short password should fail
@@ -466,8 +412,6 @@ When user wants to register a registration form should be shown.
  * Message: "Password has too few characters, at least 6 characters."
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in, like "admina".
-
-![After Input](images/tc4.6.png) 
 
 ***
 
@@ -485,8 +429,6 @@ When user wants to register a registration form should be shown.
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in, like "admina".
 
-![After Input](images/tc4.7.png) 
-
 ***
 
 ## Test case 4.8: Register with an existing user fails
@@ -503,8 +445,6 @@ When user wants to register a registration form should be shown.
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in, like "Admin".
 
-![After Input](images/tc4.8.png) 
-
 ***
 
 ## Test case 4.9: Register with not allowed characters fails
@@ -520,8 +460,6 @@ When user wants to register a registration form should be shown.
  * Message: "Username contains invalid characters."
  * The text "Not logged in", is shown.
  * Shows the register form with the name filled in but without the tag, like "abc".
-
-![After Input](images/tc4.9.png) 
  
 ***
 
@@ -538,8 +476,6 @@ When user wants to register a registration form should be shown.
  * Message: "Registered new user."
  * The text "Not logged in", is shown.
  * Shows the login form with the name filled in.
-
-![After Input](images/tc4.10.png) 
 
 ## Test case 4.11: Successful login with newly registered user
 
